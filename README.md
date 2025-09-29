@@ -49,24 +49,6 @@ Go backend ve Redis mantığını temelden anlamak için tüm işlevleri kendim 
 
   ### Project Structure - Proje Yapısı
 
-task-manager/
-│── cmd/
-│   └── api/
-│       └── main.go
-│── internal/
-│   ├── db/
-│   │   └── redis.go
-│   ├── handlers/
-│   │   └── task_handler.go
-│   ├── models/
-│   │   └── task.go
-│   ├── repos/
-│   │   └── task_repository.go
-│   └── services/
-│       └── task_service.go
-│── go.mod
-│── .env
-
 ### Usage
 
 1. Start Redis locally.
